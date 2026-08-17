@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T19:45:00Z",
+  "_captured_run_id": "r_59a6eb043d9a4ea7aaf00e3a934cc410",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote FINAL1 (6 rows, 508 columns).",
+    "NOTE: PROC SURVEYREG data=FINAL1",
+    "NOTE: PROC SURVEYREG completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

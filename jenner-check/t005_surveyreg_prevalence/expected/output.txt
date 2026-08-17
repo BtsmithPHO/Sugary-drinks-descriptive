@@ -1,0 +1,145 @@
+                     OUTCOMES = SUGARY DRINK CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS)
+                                           OUTCOME - PREVALENCE OF SCB INTAKE
+                                               DOMAIN = AGE_GROUP*DHH_SEX
+
+
+                         The SURVEYREG Procedure
+
+  Dependent Variable: SCBYES
+
+  Weight Variable: wts_p
+  Variance Estimation: BRR
+  REPWEIGHTS: 500 variables
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  46.836692       49.799870      0.9405      0.5195     -585.930648      679.604032
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                  46.836692       49.899835       49.799870
+--------------------------------------------------------------------
+
+  R-Square = 0.0000
+  Root MSE = 2189.4601
+  Dependent Mean = 46.8367
+  Denominator DF = 1
+
+                      Domain Analysis
+                      Domain Variables: AGE_GROUP, DHH_SEX
+
+  Domain: AGE_GROUP=KIDS, DHH_SEX=2
+    (no parameters computed for this domain)
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=1
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  46.836692       49.799870      0.9405      0.5195     -585.930648      679.604032
+------------------------------------------------------------------------------------------------------------
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=2
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                 100.000000        0.000000  100792877689771696.0000      0.0000      100.000000      100.000000
+------------------------------------------------------------------------------------------------------------
+
+
+               OUTCOMES = SUGAR SWEETENED BEVERAGE CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS)
+                                           OUTCOME - PREVALENCE OF SSB INTAKE
+                                               DOMAIN = AGE_GROUP*DHH_SEX
+
+
+                         The SURVEYREG Procedure
+
+  Dependent Variable: SSBYES
+
+  Weight Variable: wts_p
+  Variance Estimation: BRR
+  REPWEIGHTS: 500 variables
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.000000        0.000000                                0.000000        0.000000
+------------------------------------------------------------------------------------------------------------
+
+  R-Square = 0.0000
+  Root MSE = 0.0000
+  Dependent Mean = 0.0000
+  Denominator DF = 1
+
+                      Domain Analysis
+                      Domain Variables: AGE_GROUP, DHH_SEX
+
+  Domain: AGE_GROUP=KIDS, DHH_SEX=2
+    (no parameters computed for this domain)
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=1
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.000000        0.000000                                0.000000        0.000000
+------------------------------------------------------------------------------------------------------------
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=2
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  46.509240       49.756292      0.9347      0.5215     -585.704392      678.722872
+------------------------------------------------------------------------------------------------------------
+
+
+                      OUTCOMES = 100% JUICE CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS)
+                                          OUTCOME - PREVALENCE OF JUICE INTAKE
+                                               DOMAIN = AGE_GROUP*DHH_SEX
+
+
+                         The SURVEYREG Procedure
+
+  Dependent Variable: JUICEYES
+
+  Weight Variable: wts_p
+  Variance Estimation: BRR
+  REPWEIGHTS: 500 variables
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.000000        0.000000                                0.000000        0.000000
+------------------------------------------------------------------------------------------------------------
+
+  R-Square = 0.0000
+  Root MSE = 0.0000
+  Dependent Mean = 0.0000
+  Denominator DF = 1
+
+                      Domain Analysis
+                      Domain Variables: AGE_GROUP, DHH_SEX
+
+  Domain: AGE_GROUP=KIDS, DHH_SEX=2
+    (no parameters computed for this domain)
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=1
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.000000        0.000000                                0.000000        0.000000
+------------------------------------------------------------------------------------------------------------
+
+  Domain: AGE_GROUP=ADUL, DHH_SEX=2
+    Number of Observations: 2
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  46.509240       49.756292      0.9347      0.5215     -585.704392      678.722872
+------------------------------------------------------------------------------------------------------------
+
+

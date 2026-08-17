@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T19:20:00Z",
+  "_captured_run_id": "r_a576780d544b45b88a778d8b9c8a51ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote FID_FRL (10 rows, 10 columns).",
+    "NOTE: Read 9 rows from FID_FRL.",
+    "NOTE: Wrote SCB_FID_FRL (9 rows, 28 columns).",
+    "NOTE: PROC PRINT completed: 9 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

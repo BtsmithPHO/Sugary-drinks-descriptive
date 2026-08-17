@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T19:40:00Z",
+  "_captured_run_id": "r_b4b8c964cc3c4d40830f09943511efc7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MISREPORTALL_NCI (6 rows, 3 columns).",
+    "NOTE: Wrote HS_MISREPORT (5 rows, 17 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,158 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA hs_nci
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote hs_nci (6 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1
+
+
+NOTE: Read 6 rows from hs_nci.
+NOTE: Wrote hs1 (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1.
+NOTE: Wrote hs1_remove (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1_remove.
+NOTE: Wrote hs1_remove (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1_remove.
+NOTE: Wrote hs1_remove (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1_remove.
+NOTE: Wrote hs1_remove (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1_remove.
+NOTE: Wrote hs1_remove (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 6 rows from hs1_remove.
+NOTE: Wrote hs1_remove (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hs1_remove
+
+
+NOTE: Read 5 rows from hs1_remove.
+NOTE: Wrote hs1_remove (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA hs_final
+
+
+NOTE: Read 5 rows from hs1_remove.
+NOTE: Wrote hs_final (5 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CHILDREN
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote CHILDREN (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ADULTS
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote ADULTS (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_b4b8c964cc3c4d40830f09943511efc7/work/c857dd3e-eed7-4137-b643-fe6f0fd8a0ed
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    ADULTS                           DATA
+       2    CHILDREN                         DATA
+       3    HS1                              DATA
+       4    HS1_REMOVE                       DATA
+       5    HS_FINAL                         DATA
+       6    HS_NCI                           DATA
+
+NOTE: PROC APPEND base=WORK.ADULTS data=WORK.CHILDREN
+
+NOTE: Appended 2 rows.
+NOTE: DATA MISREPORTALL_NCI
+
+
+NOTE: Read 6 rows from ADULTS.
+NOTE: Wrote MISREPORTALL_NCI (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=MISREPORTALL_NCI
+
+NOTE: Read 6 rows from MISREPORTALL_NCI.
+NOTE: Wrote MISREPORTALL_NCI (6 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA HS_MISREPORT
+
+NOTE: Stream 1 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 6 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote HS_MISREPORT (5 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HS_MISREPORT
+
+
+NOTE: Read 5 rows from HS_MISREPORT.
+NOTE: Wrote HS_MISREPORT (5 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=HS_MISREPORT
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

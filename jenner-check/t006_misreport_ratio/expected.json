@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T19:55:00Z",
+  "_captured_run_id": "r_96ab34116f994c2ea9521ce298b01816",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote EERFINAL (5 rows, 8 columns).",
+    "NOTE: Wrote Eerfinal (4 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

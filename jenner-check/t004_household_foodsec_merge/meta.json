@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_household_foodsec_merge",
+  "source_file": "Step 4 Household and Merge_2 day recalls.sas",
+  "source_blob_sha": "324d4a6084065e3837beaa9d1556e5b0dad01140",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "Household income/education/food-security-index derivation, the exclusion cascade to the analytic sample, age/sex subgroup labeling, and the PROC DATASETS APPEND + BY-merge that combines the repo's separate adult/child misreporting datasets, ending with the misreporter-status recode. Original reads cchs.hs_nci plus the permanent OUTPUT.STEP2/STEP3_MISREPORT* datasets built by the repo's earlier steps; replaced with 6 inline synthetic household rows and small inline ADULTS/CHILDREN reporter tables covering each income/education/food-security branch."
+}

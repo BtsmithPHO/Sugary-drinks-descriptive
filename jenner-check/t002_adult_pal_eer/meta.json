@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adult_pal_eer",
+  "source_file": "Step 2 Misreporting code_adults FROM RDC.sas",
+  "source_blob_sha": "61ddfa9e8a82e0785d53a7e3e88a9aeb8a503a59",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "Adult physical-activity-level (PAL) derivation, BMI correction/self-report adjustment, and a representative slice of the IOM Estimated Energy Requirement (EER) equations by sex/BMI-category/PAL. Original reads cchs.Hs_nci from a restricted network share; replaced with 6 inline synthetic adult respondent rows spanning normal-weight and overweight, both sexes, and a range of PAL levels so the filter/branch logic exercises real paths."
+}
