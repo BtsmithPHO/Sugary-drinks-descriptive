@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_children_bmi_pal",
+  "source_file": "Step 3 Misreporting code_Children FROM RDC.sas",
+  "source_blob_sha": "a75389aed4fa75335872e16661797845c1a3a1b0",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "Age-tiered BMI-category cascade for children (2-5y via MHWGWHOP, 5-17y via MHWGWHOY, 18y via MHWGWHOA, combined into MBMI) plus the children's physical-activity-level derivation from CPAGTOT/PHSGAPA. Original reads cchs.HS_NCI from a restricted network share; replaced with 6 inline synthetic child/youth respondent rows, one per age tier and BMI category, plus activity-hours fields so PAL_3 branches fire."
+}

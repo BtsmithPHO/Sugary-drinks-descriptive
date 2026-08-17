@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_misreport_ratio",
+  "source_file": "Step 2 Misreporting code_adults FROM RDC.sas",
+  "source_blob_sha": "61ddfa9e8a82e0785d53a7e3e88a9aeb8a503a59",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "The energy-intake-ratio misreporter classification: combine IOM- and USDA-based EER estimates (PROC MEANS, rename, BY-merge), compute each respondent's reported-to-estimated energy ratio, and classify as under-reporter/plausible/over-reporter via the repo's own 0.7/1.42 cutoffs. Original builds EER/EER1 from cchs.Hs_nci earlier in the same script (restricted CCHS 2015 Nutrition PUMF network share); replaced with 5 small inline EER/EER1 datasets whose values were chosen to land in all three reporter categories."
+}

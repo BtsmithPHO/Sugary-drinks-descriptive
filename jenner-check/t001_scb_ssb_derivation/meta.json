@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scb_ssb_derivation",
+  "source_file": "Step 1 SD Derivation_2day recalls",
+  "source_blob_sha": "38321913c34de2ca336529f570097b182758ac84",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "Core SSB/SCB food-code classification logic from Step 1 (double-count removal, CDE_NEW derivation, 5 of the 15 SSBCAT branches retained for a compact but representative run). Original reads cchs.FID/cchs.FRL from a restricted network share (CCHS 2015 Nutrition PUMF); replaced with 10 inline synthetic food-intake records spanning soda, coffee, tea, sports-drink, plant-based, and 100%-juice codes plus a duplicate row to exercise the double-count branch."
+}

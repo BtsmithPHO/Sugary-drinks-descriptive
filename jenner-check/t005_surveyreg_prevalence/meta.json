@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_surveyreg_prevalence",
+  "source_file": "POPULATION_SD SSB JUICE unadjust.sas",
+  "source_blob_sha": "599a8aebf59227711953145fa96b0f84407cfd40",
+  "source_commit": "9d3b04a219dc92de35c0bac5e099c719d1d9db96",
+  "notes": "The repo's unadjusted PROC SURVEYREG population analysis: prevalence of SCB/SSB/juice consumption by AGE_GROUP, domain-analyzed by AGE_GROUP*DHH_SEX, with VARMETHOD=BRR and a 500-variable bootstrap repweights system (bsw1-bsw500), matching CCHS PUMF's replicate-weight design. Original reads baseline.baseline_1day, a permanent dataset the repo's own Step 1-4 pipeline builds from restricted CCHS 2015 Nutrition PUMF data on a network share; replaced with 6 inline synthetic respondents and a deterministic (non-random) bsw1-bsw500 array so the BRR variance estimation has a real replicate structure. ODS RTF output path dropped; MODEL/DOMAIN/LSMEANS/WEIGHT/REPWEIGHTS statements unmodified."
+}

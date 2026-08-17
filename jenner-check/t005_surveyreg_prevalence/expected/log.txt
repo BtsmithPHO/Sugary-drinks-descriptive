@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA FINAL0
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote FINAL0 (6 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FINAL1
+
+
+NOTE: Read 6 rows from FINAL0.
+NOTE: Wrote FINAL1 (6 rows, 508 columns).
+NOTE: DATA elapsed:
+  wall  0.02 seconds
+  cpu   0.02 seconds
+NOTE: Option TITLE changed to OUTCOMES = SUGARY DRINK CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS).
+NOTE: Option TITLE2 changed to OUTCOME - PREVALENCE OF SCB INTAKE.
+NOTE: Option TITLE3 changed to DOMAIN = AGE_GROUP*DHH_SEX.
+NOTE: PROC SURVEYREG data=FINAL1
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYREG completed.
+NOTE: Option TITLE changed to OUTCOMES = SUGAR SWEETENED BEVERAGE CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS).
+NOTE: Option TITLE2 changed to OUTCOME - PREVALENCE OF SSB INTAKE.
+NOTE: Option TITLE3 changed to DOMAIN = AGE_GROUP*DHH_SEX.
+NOTE: PROC SURVEYREG data=FINAL1
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYREG completed.
+NOTE: Option TITLE changed to OUTCOMES = 100% JUICE CONSUMPTIONPREDICTOR = SUBGROUPS (M/F 2-18 19+ YEARS).
+NOTE: Option TITLE2 changed to OUTCOME - PREVALENCE OF JUICE INTAKE.
+NOTE: Option TITLE3 changed to DOMAIN = AGE_GROUP*DHH_SEX.
+NOTE: PROC SURVEYREG data=FINAL1
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYREG completed.

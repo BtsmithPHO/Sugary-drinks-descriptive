@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T19:35:00Z",
+  "_captured_run_id": "r_f906934bb9c34895a8a3d05a2fcc961e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CHILDREN (6 rows, 10 columns).",
+    "NOTE: Wrote PAL (6 rows, 16 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
